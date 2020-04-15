@@ -1,12 +1,12 @@
 # 2020_HCI_Project_YUM
 
-### **1. Group members**
+## **1. Group members**
 
-- 1771086 고승의
-- 1771023 박지연
-- 1771033 심정민
+- Computer Engineering 1771086 고승의
+- Computer Engineering 1771023 박지연
+- Computer Engineering 1771033 심정민
 
-### 2. Problem statement
+## 2. Problem statement
 
 When the general public wants to see various information about the interior and pictures applied with the actual interior, the search range is so wide that they may not know how to search.
 In addition, there are various terminology related to interior, so it is not easy to explain what you want or to understand what is fashionable these days without helping interior experts.
@@ -18,11 +18,11 @@ Users can simply view the interior information blog related to the tag by clicki
 The ultimate goal of the user is to see the desired interior reference sites at a glance and collect them. 
 So, the most important point of this project is how to effectively classify and sort tagged blogs. Also, detailed method implementation is needed for how to collect and add interior and suitable Naver blog.
 
-### 3. GR1 Analysis
+## 3. GR1 Analysis
 
 <img width="613" alt="analysis" src="https://user-images.githubusercontent.com/40761315/79321599-94da6380-7f46-11ea-9a07-5f29d2e5ccb4.PNG">
 
-#### 1). User Analysis
+### 1). User Analysis
 
 <img width="615" alt="user_1" src="https://user-images.githubusercontent.com/40761315/79321639-9f94f880-7f46-11ea-813e-38fcd9a85c0c.PNG">
 
@@ -38,7 +38,7 @@ So, the most important point of this project is how to effectively classify and 
 
 <img width="615" alt="user_4" src="https://user-images.githubusercontent.com/40761315/79321716-bb000380-7f46-11ea-8c37-be48ee0f1ba7.PNG">
 
-#### 2). Task Analysis
+### 2). Task Analysis
 
 <img width="613" alt="task_1" src="https://user-images.githubusercontent.com/40761315/79321730-bf2c2100-7f46-11ea-931e-272f37401069.PNG">
 
@@ -46,7 +46,7 @@ So, the most important point of this project is how to effectively classify and 
 
 <img width="613" alt="task_3" src="https://user-images.githubusercontent.com/40761315/79321755-c94e1f80-7f46-11ea-9e71-e127e18fef7d.PNG">
 
-#### 3). Domain Analysis
+### 3). Domain Analysis
 
 <img width="613" alt="domain_1" src="https://user-images.githubusercontent.com/40761315/79321761-cce1a680-7f46-11ea-9d23-a6ff1799963c.PNG">
 
