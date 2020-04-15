@@ -20,35 +20,34 @@ So, the most important point of this project is how to effectively classify and 
 
 ## 3. GR1 Analysis
 
-<img width="613" alt="analysis" src="https://user-images.githubusercontent.com/40761315/79321599-94da6380-7f46-11ea-9a07-5f29d2e5ccb4.PNG">
+![gr_hw1-03](https://user-images.githubusercontent.com/40761315/79323936-d1f42500-7f49-11ea-8384-0141c79b6abf.jpg)
 
 ### 1). User Analysis
 
-<img width="615" alt="user_1" src="https://user-images.githubusercontent.com/40761315/79321639-9f94f880-7f46-11ea-813e-38fcd9a85c0c.PNG">
+![gr_hw1-04](https://user-images.githubusercontent.com/40761315/79323952-d7ea0600-7f49-11ea-95ae-973b62ba0fae.jpg)
 
-<img width="614" alt="user_1_interview" src="https://user-images.githubusercontent.com/40761315/79321651-a3c11600-7f46-11ea-86f6-6498f7e25845.PNG">
+![gr_hw1-05](https://user-images.githubusercontent.com/40761315/79323962-db7d8d00-7f49-11ea-9616-71f6f0877b09.jpg)
 
-<img width="617" alt="user_2" src="https://user-images.githubusercontent.com/40761315/79321661-a885ca00-7f46-11ea-80e8-96079555fd2f.PNG">
+![gr_hw1-06](https://user-images.githubusercontent.com/40761315/79323984-e3d5c800-7f49-11ea-8678-29dc1646b19e.jpg)
 
-<img width="616" alt="user_2_2" src="https://user-images.githubusercontent.com/40761315/79321680-ade31480-7f46-11ea-8fa3-e398094c0772.PNG">
+![gr_hw1-07](https://user-images.githubusercontent.com/40761315/79323996-e7694f00-7f49-11ea-88ac-7c74cf70fc5b.jpg)
 
-<img width="615" alt="user_3" src="https://user-images.githubusercontent.com/40761315/79321692-b20f3200-7f46-11ea-9b50-52d9d7696e83.PNG">
+![gr_hw1-08](https://user-images.githubusercontent.com/40761315/79324002-e9cba900-7f49-11ea-9c77-1ffb3b00c3cb.jpg)
 
-<img width="614" alt="user_3_2" src="https://user-images.githubusercontent.com/40761315/79321702-b63b4f80-7f46-11ea-92f6-be7023a63675.PNG">
+![gr_hw1-09](https://user-images.githubusercontent.com/40761315/79324008-ec2e0300-7f49-11ea-9484-113e30ad71e8.jpg)
 
-<img width="615" alt="user_4" src="https://user-images.githubusercontent.com/40761315/79321716-bb000380-7f46-11ea-8c37-be48ee0f1ba7.PNG">
+![gr_hw1-10](https://user-images.githubusercontent.com/40761315/79324015-edf7c680-7f49-11ea-921b-2a5d3b28498f.jpg)
 
 ### 2). Task Analysis
 
-<img width="613" alt="task_1" src="https://user-images.githubusercontent.com/40761315/79321730-bf2c2100-7f46-11ea-931e-272f37401069.PNG">
+![gr_hw1-11](https://user-images.githubusercontent.com/40761315/79324022-f05a2080-7f49-11ea-88c4-173523488c72.jpg)
 
-<img width="613" alt="task_2" src="https://user-images.githubusercontent.com/40761315/79321744-c5ba9880-7f46-11ea-83c4-ae0e744bf114.PNG">
+![gr_hw1-12](https://user-images.githubusercontent.com/40761315/79324033-f2bc7a80-7f49-11ea-878f-2fac1cea8770.jpg)
 
-<img width="613" alt="task_3" src="https://user-images.githubusercontent.com/40761315/79321755-c94e1f80-7f46-11ea-9e71-e127e18fef7d.PNG">
+![gr_hw1-13](https://user-images.githubusercontent.com/40761315/79324045-f4863e00-7f49-11ea-9234-0909aaa0a0c4.jpg)
 
 ### 3). Domain Analysis
 
-<img width="613" alt="domain_1" src="https://user-images.githubusercontent.com/40761315/79321761-cce1a680-7f46-11ea-9d23-a6ff1799963c.PNG">
+![gr_hw1-14](https://user-images.githubusercontent.com/40761315/79324059-f819c500-7f49-11ea-916e-9f3280902888.jpg)
 
-<img width="613" alt="domain_2" src="https://user-images.githubusercontent.com/40761315/79321772-d0752d80-7f46-11ea-9a5e-65c3e1244144.PNG">
-
+![gr_hw1-15](https://user-images.githubusercontent.com/40761315/79324062-fa7c1f00-7f49-11ea-9156-548a4f4f6be0.jpg)
